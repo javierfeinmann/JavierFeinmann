@@ -143,7 +143,7 @@ Economista de finanzas públicas. Actualmente **Postdoctoral Research Fellow en 
 of Economics (PSE)** y el **EU Tax Observatory**. **En 2027 se incorpora a Sciences Po
 (Department of Economics) como Assistant Professor.** Doctorado en Berkeley.
 
-- Contacto público: `jfeinmann@berkeley.edu` · Office R4-14, PSE, ENS Campus Jordan
+- Contacto público: `jfeinmann@berkeley.edu` · Office R4-14, PSE, ENS Campus Jourdan
 - Temas: evasión y colusión fiscal (*payments under the table*), progresividad tributaria,
   desigualdad, educación superior y movilidad social, mercados de crédito.
 - Contextos empíricos: sobre todo **Brasil** (datos administrativos), más Uruguay, República
@@ -473,3 +473,11 @@ Sin commitear (Javier revisa y pushea).
 - **Work in progress pasa a lista simple** (sin acordeón), como la página de Damian Vergara: `main.js`, `index.html`
   (`<ul id="listProgress">`), `style.css` (bloque `Work in Progress`). Cache-busting subido a `?v=20261106`.
 - CV: el commit `359c5e7` (ya pusheado) reemplazó los CV viejos por `files/home/Feinmann_CV.pdf` (+ `.docx`).
+
+### 2026-12-29 — Correcciones de texto y dos eventos
+
+- `index.html`: "the Sciences Po's" → "Sciences Po's"; "ENS Campus Jordan" → "ENS Campus Jourdan".
+- `progress.json`: coautora "Ana Paula France" → "Ana Paula Franco".
+- `wp.json`: `Papers-Two` suma el chip "IIPF Young Economists Award (2025)".
+- `events.json`: nuevo seminario en Aix-Marseille School of Economics (2027-04-08, paper `TBD`);
+  SkiPE 2027 pasa de `TBD` a *"Who Qualifies? ..."* (título completo).

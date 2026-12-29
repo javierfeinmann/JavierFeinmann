@@ -95,6 +95,16 @@
         "event": "SkiPE Workshop 2027",
         "kind": "Workshop",
         "location": "Lenzerheide, Switzerland",
+        "paper": "Who Qualifies? Firm Responses and Selection into Preferential Tax Regimes",
+        "link": "",
+        "linkLabel": ""
+    },
+
+    {
+        "date": "2027-04-08",
+        "event": "Aix-Marseille School of Economics",
+        "kind": "Seminar",
+        "location": "Marseille, France",
         "paper": "TBD",
         "link": "",
         "linkLabel": ""
